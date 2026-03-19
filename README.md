@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Jill 👋
 
-<!--
-**jilljungbluth-dev/jilljungbluth-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Developer with 8+ years of experience specializing in PHP and Laravel.
 
-Here are some ideas to get you started:
+## 🔧 Tech Stack
+- Laravel
+- PHP
+- MySQL
+- REST APIs
+- JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💼 Experience
+Working as a backend developer at a digital agency, building and maintaining production systems.
+
+- Laravel applications
+- Legacy systems (CodeIgniter)
+- API integrations (PayPal, third-party services)
+- Database migrations and system upgrades
+
+## 🚀 Portfolio Projects
+
+### Laravel Task Management REST API
+https://github.com/jilljungbluth-dev/laravel-task-management-api
+
+### Laravel User Management System
+https://github.com/jilljungbluth-dev/laravel-user-management-system
+
+### Laravel Weather API Integration
+https://github.com/jilljungbluth-dev/laravel-weather-api
+
+## 📫 Freelance
+
+Available for Laravel backend development, API development, and system integrations.
